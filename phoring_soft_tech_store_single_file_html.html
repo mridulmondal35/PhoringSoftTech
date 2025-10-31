@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Phoring SoftTech — App Development Store</title>
+  <style>
+    :root{--accent:#0b74ff;--muted:#6b7280;--card:#ffffff;--bg:#f7fbff}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial;line-height:1.5;background:var(--bg);color:#0f172a}
+    header{background:linear-gradient(90deg,#0b74ff 0%, #7dd3fc 100%);color:white;padding:28px 16px}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;background:rgba(255,255,255,0.12);border-radius:12px;display:grid;place-items:center;font-weight:700}
+    h1{margin:0;font-size:20px}
+    p.lead{margin:8px 0 0;color:rgba(255,255,255,0.95)}
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;margin-top:18px}
+    .cta{margin-top:12px}
+    .btn{display:inline-block;background:white;color:var(--accent);padding:10px 16px;border-radius:10px;font-weight:600;text-decoration:none}
+
+    main{padding:28px 16px}
+    .grid{display:grid;gap:18px}
+    .services{grid-template-columns:repeat(1,1fr)}
+    @media(min-width:760px){.hero{grid-template-columns:1fr 420px}.services{grid-template-columns:repeat(3,1fr)}.features{display:flex;gap:18px}}
+
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(8,15,30,0.06)}
+    .service-title{font-weight:700;margin:8px 0}
+    .muted{color:var(--muted);font-size:14px}
+
+    .pricing{display:grid;grid-template-columns:1fr;gap:12px}
+    @media(min-width:760px){.pricing{grid-template-columns:repeat(3,1fr)}}
+    .price{padding:18px;border-radius:12px}
+    .price h3{margin:0}
+    .price .amount{font-size:20px;font-weight:800;margin-top:8px}
+
+    form .row{display:grid;grid-template-columns:1fr;gap:10px}
+    @media(min-width:760px){form .row{grid-template-columns:1fr 1fr}}
+    input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef9;background:white}
+    textarea{min-height:120px;resize:vertical}
+    .actions{display:flex;gap:8px;flex-wrap:wrap}
+
+    footer{padding:24px 16px;background:linear-gradient(180deg,rgba(11,116,255,0.06),transparent)}
+    .foot-inner{max-width:1100px;margin:0 auto}
+
+    .small{font-size:13px;color:var(--muted)}
+    .screenshot{height:220px;border-radius:12px;background:linear-gradient(180deg,#ffffff,#eef7ff);display:grid;place-items:center;color:var(--muted);border:1px dashed #dbeafe}
+
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:#eef2ff;color:#3730a3;font-weight:700;font-size:12px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <div class="logo">PS</div>
+        <div>
+          <h1>Phoring SoftTech</h1>
+          <p class="lead">Custom Android Apps — Web→App · Biography App · Gift App · Fast Delivery</p>
+        </div>
+      </div>
+      <div class="hero">
+        <div style="padding-top:18px">
+          <div class="card">
+            <div class="badge">Intro Offer</div>
+            <h2 style="margin-top:12px">Get your Android App — affordable & fast</h2>
+            <p class="muted">We build conversion-ready Android apps from websites, personal biography apps for creators, and small gift apps for events. No hassle — source code included with premium plans.</p>
+            <div class="cta">
+              <a class="btn" href="#order">Order Now</a>
+              <a style="margin-left:8px;color:white;text-decoration:underline" href="#services">See Services</a>
+            </div>
+            <ul style="margin-top:14px;padding-left:18px;color:var(--muted)">
+              <li>Fast turnaround — prototype in 48 hours</li>
+              <li>Source code & installation guidance</li>
+              <li>Optional Play Store submission</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div class="card">
+            <div class="screenshot">
+              <div>
+                <strong>App Preview</strong>
+                <div class="small">(Replace this placeholder with your app screenshots)</div>
+              </div>
+            </div>
+            <div style="display:flex;justify-content:space-between;margin-top:12px">
+              <div class="small">Delivery: 2–7 days</div>
+              <div class="small">Support: 30 days</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="services" class="grid services">
+      <div class="card">
+        <h3 class="service-title">Web → App Conversion</h3>
+        <p class="muted">Already have a website? We'll convert it into an Android app with responsive UI, offline caching and push-notification setup (optional).</p>
+      </div>
+      <div class="card">
+        <h3 class="service-title">Biography App</h3>
+        <p class="muted">Create a personal app showcasing your biography, portfolio, social links, and integrated contact forms — great for creators and professionals.</p>
+      </div>
+      <div class="card">
+        <h3 class="service-title">Gift & Event App</h3>
+        <p class="muted">Small, themed apps for birthdays, anniversaries or events — include images, messages, and a 'send to friend' feature.</p>
+      </div>
+    </section>
+
+    <section style="margin-top:22px">
+      <h2>Pricing (Example)</h2>
+      <div class="pricing">
+        <div class="price card">
+          <h3>Basic</h3>
+          <div class="amount">BDT 3,000</div>
+          <p class="muted">Simple Web→App wrapper, 1 screen, basic styling, delivery 2–3 days.</p>
+        </div>
+        <div class="price card">
+          <h3>Standard</h3>
+          <div class="amount">BDT 7,000</div>
+          <p class="muted">Multi-screen app, contact form, basic offline support, Play Store help.</p>
+        </div>
+        <div class="price card">
+          <h3>Premium</h3>
+          <div class="amount">BDT 15,000</div>
+          <p class="muted">Custom UI, push notifications, source code, 30 days support, Play Store submission.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="order" style="margin-top:22px">
+      <h2>Place an Order</h2>
+      <div class="card">
+        <form id="orderForm">
+          <div class="row">
+            <div>
+              <label class="small">Your Name</label>
+              <input id="name" placeholder="Full name" required />
+            </div>
+            <div>
+              <label class="small">Email</label>
+              <input id="email" type="email" placeholder="you@example.com" required />
+            </div>
+          </div>
+
+          <div style="margin-top:10px">
+            <label class="small">Service</label>
+            <select id="service">
+              <option>Web to App Conversion</option>
+              <option>Biography App</option>
+              <option>Gift / Event App</option>
+              <option>Custom Android App</option>
+            </select>
+          </div>
+
+          <div style="margin-top:10px">
+            <label class="small">Project Details</label>
+            <textarea id="details" placeholder="Describe your project, link to website (if any), features you need..."></textarea>
+          </div>
+
+          <div style="margin-top:10px" class="row">
+            <div>
+              <label class="small">Budget (approx)</label>
+              <input id="budget" placeholder="e.g. BDT 7,000" />
+            </div>
+            <div>
+              <label class="small">Preferred Delivery</label>
+              <input id="delivery" placeholder="e.g. 5 days" />
+            </div>
+          </div>
+
+          <div style="margin-top:12px" class="actions">
+            <button type="button" id="whatsapp" class="btn">Order via WhatsApp</button>
+            <button type="button" id="copyBtn" class="btn" style="background:var(--accent);color:white">Copy Order Text</button>
+            <a class="btn" href="mailto:you@example.com?subject=Order%20-%20Phoring%20SoftTech" style="background:#111;color:white">Email Us</a>
+          </div>
+
+          <p class="small" style="margin-top:10px">Note: Replace the WhatsApp number in the script with your real number. The buttons generate a ready message to send to Phoring SoftTech.</p>
+        </form>
+      </div>
+    </section>
+
+    <section style="margin-top:22px">
+      <h2>Why choose Phoring SoftTech?</h2>
+      <div class="card">
+        <ul>
+          <li>Engineer-led development — practical & reliable</li>
+          <li>Source code & simple documentation provided with all paid plans</li>
+          <li>Local Bangladesh pricing and fast local support</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="foot-inner">
+      <div style="display:flex;flex-direction:column;gap:8px;align-items:flex-start">
+        <div style="display:flex;align-items:center;gap:12px">
+          <div class="logo" style="background:white;color:var(--accent);">PS</div>
+          <div>
+            <strong>Phoring SoftTech</strong>
+            <div class="small">Android App Development • Web → App • Biography & Gift Apps</div>
+          </div>
+        </div>
+
+        <div style="margin-top:12px">
+          <div class="small">Contact (placeholder):</div>
+          <div class="small">WhatsApp: +8801XXXXXXXXX | Email: you@example.com</div>
+        </div>
+
+        <div style="margin-top:12px" class="small">© Phoring SoftTech — Built with care. Replace contact details before publishing.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Replace this with your real WhatsApp phone number in international format, no + or leading zeros for wa.me
+    const WHATSAPP_NUMBER = '8801XXXXXXXXX'; // e.g. '8801712345678'
+
+    function buildMessage(){
+      const name = document.getElementById('name').value || '[No name]';
+      const email = document.getElementById('email').value || '[No email]';
+      const service = document.getElementById('service').value;
+      const details = document.getElementById('details').value || '[No details]';
+      const budget = document.getElementById('budget').value || '[No budget]';
+      const delivery = document.getElementById('delivery').value || '[No delivery]';
+
+      return `New order from website:\nName: ${name}\nEmail: ${email}\nService: ${service}\nBudget: ${budget}\nWanted in: ${delivery}\nDetails: ${details}`;
+    }
+
+    document.getElementById('whatsapp').addEventListener('click', ()=>{
+      const msg = buildMessage();
+      const encoded = encodeURIComponent(msg);
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`;
+      window.open(url,'_blank');
+    });
+
+    document.getElementById('copyBtn').addEventListener('click', async ()=>{
+      const msg = buildMessage();
+      try{
+        await navigator.clipboard.writeText(msg);
+        alert('Order text copied to clipboard — paste in WhatsApp or Email.');
+      }catch(e){
+        alert('Could not copy automatically. Please select and copy the text manually:\n\n' + msg);
+      }
+    });
+  </script>
+</body>
+</html>
